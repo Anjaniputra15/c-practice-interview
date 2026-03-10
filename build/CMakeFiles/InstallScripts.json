@@ -1,0 +1,25 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/baba/Downloads/cpp-masters-master/build/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/strings/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/functempls/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/classtemplates/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/sfinae/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/constexpr/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/concepts/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/inference/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/variadics/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/lambdas/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/ranges/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/allocators/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/smartptrs/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/runtimepoly/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/concurrency/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/queues/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/atomics/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/parallel/cmake_install.cmake",
+		"/Users/baba/Downloads/cpp-masters-master/build/coroutines/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

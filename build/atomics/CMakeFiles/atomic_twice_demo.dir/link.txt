@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/atomic_twice_demo.dir/atomic_twice_demo.cc.o -o atomic_twice_demo  -latomic

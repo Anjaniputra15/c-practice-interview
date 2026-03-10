@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/custom_mutex_demo.dir/custom_mutex_demo.cc.o -o custom_mutex_demo  -latomic

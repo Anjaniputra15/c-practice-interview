@@ -1,0 +1,10 @@
+# Compiled binaries
+*.o
+*.out
+*.exe
+bitscope/bitscope
+*.dSYM/
+
+# OS files
+.DS_Store
+Thumbs.db

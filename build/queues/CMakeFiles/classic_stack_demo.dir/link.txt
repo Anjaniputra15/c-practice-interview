@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/classic_stack_demo.dir/classic_stack_demo.cc.o -o classic_stack_demo  -latomic

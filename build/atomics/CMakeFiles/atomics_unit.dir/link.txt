@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/atomics_unit.dir/sptr_race.cc.o CMakeFiles/atomics_unit.dir/sptr_mutex.cc.o CMakeFiles/atomics_unit.dir/inc_corr.cc.o CMakeFiles/atomics_unit.dir/sptr_atomic.cc.o -o atomics_unit  /opt/anaconda3/lib/libgtest_main.1.11.0.dylib /opt/anaconda3/lib/libgtest.1.11.0.dylib

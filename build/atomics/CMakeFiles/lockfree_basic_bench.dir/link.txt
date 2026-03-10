@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/lockfree_basic_bench.dir/lockfree_basic_bench.cc.o -o lockfree_basic_bench  -latomic

@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/smartptrs_unit.dir/prvalue.cc.o CMakeFiles/smartptrs_unit.dir/movable.cc.o CMakeFiles/smartptrs_unit.dir/sankels.cc.o CMakeFiles/smartptrs_unit.dir/sankels_complete.cc.o -o smartptrs_unit  /opt/anaconda3/lib/libgtest_main.1.11.0.dylib /opt/anaconda3/lib/libgtest.1.11.0.dylib
