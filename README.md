@@ -1,4 +1,4 @@
-# 📖 How to Read the `cpp-masters` Repo
+# 📖 How to Read the `cpp` Repo
 
 This is a **MIPT masters-level C++ course** repo. Each `.cc` file is a self-contained lesson, usually written as a **Google Test** unit test. The best way to learn from it is to read the files in a deliberate order, from foundational to advanced.
 
