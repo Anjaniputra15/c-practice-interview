@@ -95,5 +95,4 @@ Read these in any order based on interest.
 5. **Compile & run** — many demos print output or show race conditions that only appear at runtime
 6. **Pair files**: look for files with related names (e.g. `eq.cc` → `eq-require.cc` → `eq-enableif.cc` → `eq-constexprif.cc` shows the _same problem_ solved four different ways)
 
-> [!NOTE]
-> The course slides are available at https://sourceforge.net/projects/cpp-lects-rus (referenced in every file header). Pairing the slides with the code gives you the full lecture experience.
+
